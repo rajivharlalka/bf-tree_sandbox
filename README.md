@@ -1,6 +1,6 @@
 # Sandbox for Bf-tree
 
-This repository is my sandbox implementation of parts of the paper Bf-tree in zig.
+This repository is my sandbox implementation of parts of the paper [Bf-tree](https://vldb.org/pvldb/vol17/p3442-hao.pdf) in zig.
 
 A lot of AI and agents were used in generation as my aim was to look at results and have a demo implementation.
 
